@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Runtime bundles & Wine bottles (distributed via Releases)
+dist/
+dist-backup-*/
+d3dmetal/
+dxmt/
+bottle/
+version/
+Minecraft Launcher.app/
+
+# User config, logs, and tokens (NEVER commit)
+settings.txt
+settings.txtt
+token_cache.bin
+*.log
+logs/
+*.msixvc
+.valid
+.vaild
+.install_state.json
+
+# Editor & scratch backups
+.vscode/
+*.bak*
+*.recall
+*.ed
+xres
